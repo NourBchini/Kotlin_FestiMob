@@ -1,0 +1,3 @@
+# Copy this file to local.properties (gitignored) and set your API base URL.
+# Retrofit requires a trailing slash.
+API_BASE_URL=https://your-api-host.example/api-festijeux/

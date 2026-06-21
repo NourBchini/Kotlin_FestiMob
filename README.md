@@ -19,7 +19,7 @@ The app talks to a remote REST API. The base URL is configured locally in
 5. [Getting started](#getting-started)
 6. [Roles & access](#roles--access)
 7. [API endpoints used](#api-endpoints-used)
-8. [Notes & limitations](#notes--limitations)
+
 
 ---
 
@@ -240,13 +240,3 @@ Sessions are kept via cookies — see the custom `CookieJar` in
 `RetrofitInstance.kt`. After a successful login, every subsequent request
 automatically carries the session cookie.
 
----
-
-## Notes & limitations
-
-- The API base URL lives in `local.properties` (`API_BASE_URL`) and is injected at
-  build time via `BuildConfig.BASE_URL`. Use `local.properties.example` as a template.
-- Filtering for games is done **client-side** for now, after `GET api/jeux/all`.
-  That's fine while the dataset is small; if it grows we'd push the filter to the API.
-- When adding a game, the user must type a valid `éditeur` id by hand — a future
-  improvement would be to pick the éditeur from a list.
